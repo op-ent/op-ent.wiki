@@ -1,7 +1,3 @@
-# Epic 1
-
-## Introduction
-
 The purpose of this document is to establish clear expectations & objectives for the 1st epic.
 
 The main objective at the end of the sprint is to get a functional authentication system, schools management and subjects module.
